@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  scroll-behavior: smooth;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: rgba(0,0,0,0.3);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* HERO */
+#home {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#home h1 {
+  font-size: 40px;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px;
+  text-align: center;
+}
+
+/* SKILLS */
+#skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+#skills li {
+  background: rgba(255,255,255,0.2);
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* PROJECT */
+#projects div {
+  background: rgba(255,255,255,0.2);
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  margin: auto;
+  transition: 0.3s;
+}
+
+#projects div:hover {
+  transform: scale(1.05);
+}
+
+/* LINKS */
+#projects a {
+  color: #ffd700;
+}
+
+/* FORM */
+input, textarea {
+  width: 60%;
+  padding: 10px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ffd700;
+  border: none;
+  border-radius: 20px;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  input, textarea {
+    width: 90%;
+  }
+}
